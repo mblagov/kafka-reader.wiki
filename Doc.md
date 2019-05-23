@@ -7,5 +7,5 @@ Welcome to the kafka-reader wiki!
 Принимаемый формат json:
 {"message":"msg","status":"sts","event_type":"et","timestamp":9988776655}
 
-Поля, по которым происходит партицирование: event_type и timestamp, они не могут быть null. 
+Поля, по которым происходит партицирование: event_type и timestamp, они не могут быть null. В этом случае сообщение не будет сохранено в базу.
 
